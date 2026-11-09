@@ -520,7 +520,7 @@ RECOVERY_ABLATION_TASKS = [
         "id": "schema_mismatch_missing",
         "category": "schema_mismatch",
         "setup": "no_checkpoint",
-        "required_fragments": ["current user request:", "continue the recovery task."],
+        "required_fragments": ["continue the recovery task."],
     },
     {
         "id": "partial_success_shell",

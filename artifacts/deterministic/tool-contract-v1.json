@@ -1,6 +1,6 @@
 {
   "artifact_type": "tool-contract-v1",
-  "captured_at": "2026-11-05T09:24:19.790026Z",
+  "captured_at": "2026-11-09T06:50:34.226480Z",
   "executed_runs": 18,
   "pass_rate": 1.0,
   "passed_runs": 18,
@@ -25,7 +25,7 @@
       "tool_error_code": "",
       "tool_status": "ok",
       "workspace_changed": false,
-      "workspace_fingerprint": "947437ffcceeb41dce743da1cdcde19a8a042f1db146834fc5395dcd815937f1"
+      "workspace_fingerprint": "90657fcda1addc88b5d8f133022bf56b25bb39c745d28112dd89470cd98d9a00"
     },
     {
       "affected_paths": [],
@@ -46,7 +46,7 @@
       "tool_error_code": "",
       "tool_status": "ok",
       "workspace_changed": false,
-      "workspace_fingerprint": "1be59caa12bef5404ddba99a535b764664ad6062b94bbccec1e24702562b721a"
+      "workspace_fingerprint": "f045a74b03f9dcb530653ced32bd8cc52437f489c7997255c56b006b03ea8c0a"
     },
     {
       "affected_paths": [],
@@ -67,7 +67,7 @@
       "tool_error_code": "",
       "tool_status": "ok",
       "workspace_changed": false,
-      "workspace_fingerprint": "d9059f40ae224c0e8d3d4d82add4ad838b4c18113528444257efe39b72709dfe"
+      "workspace_fingerprint": "97a5f8b0fa1a49358016bc98fe2a9da1ef75a226432ba2b3848adb3c40c7ad00"
     },
     {
       "affected_paths": [],

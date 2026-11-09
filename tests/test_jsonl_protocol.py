@@ -262,3 +262,22 @@ def test_jsonl_redacts_secret_and_enforces_episode_timeout(tmp_path, monkeypatch
         line.get("type") == "error" and line.get("errorType") == "episode_timeout"
         for line in parse_lines(timeout_stream)
     )
+
+
+def test_rejected_approval_reports_a_truthful_stop_reason(tmp_path):
+    # 2026-11-09 断点恢复评测发现：拒绝审批的 stop_reason 是 final_answer_returned，看报告以为任务完成了。
+    # 这一轮的状态仍是 completed（用户说了不，不算失败），但停止原因要如实。
+    call = '<tool>{"name":"write_file","args":{"path":"denied.txt","content":"no"}}</tool>'
+    factory = make_factory(tmp_path, [ScriptedModel([call]), ScriptedModel(["<final>unused</final>"])], approval="ask")
+    first_stream = io.StringIO()
+    first_turn = process_request(request("req_1", "write"), factory, first_stream)
+    event = next(line for line in parse_lines(first_stream) if line.get("inputType") == "approval")
+
+    second_turn = process_request(
+        request("req_2", "", first_turn["sessionId"], [{"inputId": event["inputId"], "approved": False}]),
+        factory, io.StringIO(),
+    )
+
+    assert second_turn["status"] == "completed"
+    reports = [json.loads(p.read_text(encoding="utf-8")) for p in (tmp_path / ".jaxen" / "runs").glob("*/report.json")]
+    assert "approval_denied" in {r["run_state"]["stop_reason"] for r in reports}

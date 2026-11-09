@@ -82,7 +82,6 @@ class ToolExecutor:
     def __init__(self, agent):
         self.agent = agent
         # 绝对路径 -> 模型最近一次看到的内容指纹；跨 run 保留，Session 内有效。
-        self._observed_files = {}
         self.reset_run_state()
 
     def execute(self, name, args):
@@ -165,6 +164,11 @@ class ToolExecutor:
             digest = file_freshness(raw_path, self.agent.root)
             if digest:
                 self._observed_files[self._file_key(raw_path)] = digest
+
+    @property
+    def _observed_files(self):
+        """读过的文件的内容指纹。存在会话里：只放内存的话，进程重启后"文件变了要先重读"的保护就没了。"""
+        return self.agent.session.setdefault("observed_files", {})
 
     def _stale_edit_reason(self, name, args):
         """Why an edit must read the file first, or '' when it may proceed."""

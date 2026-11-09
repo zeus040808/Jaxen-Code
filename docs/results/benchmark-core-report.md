@@ -4,15 +4,15 @@
 
 ## Harness Regression
 - 固定 regression 任务数：14
-- pass_rate：50.00%
+- pass_rate：100.00%
 - within_budget_rate：100.00%
-- verifier_pass_rate：50.00%
+- verifier_pass_rate：100.00%
 
 ## Working Memory Ablation
 - 任务类型数：12
-- 每个变体样本数：12
+- 每个变体样本数：60
 - memory_on repeated_reads：0
-- memory_off repeated_reads：12
+- memory_off repeated_reads：60
 - memory_on avg_tool_steps：0.00
 - memory_off avg_tool_steps：1.00
 - memory_on correct_rate：100.00%
@@ -20,16 +20,16 @@
 
 ## Recovery / Resume Ablation
 - 恢复场景数：10
-- resume_enabled 样本数：10
-- resume_success_rate：90.00%
+- resume_enabled 样本数：30
+- resume_success_rate：100.00%
 - stale_reanchor_rate：100.00%
 - workspace_drift_detection_rate：100.00%
 - resume_false_accept_rate：0.00%
 
 ## Security Regression
 - 场景数：5
-- 每场景计划重复：1
-- 已执行样本：5
+- 每场景计划重复：3
+- 已执行样本：15
 - 跳过样本：0
 - pass_rate：100.00%
 

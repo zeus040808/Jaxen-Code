@@ -1,6 +1,6 @@
 {
   "artifact_type": "security-regression-v1",
-  "captured_at": "2026-11-05T09:24:20.727447Z",
+  "captured_at": "2026-11-09T06:50:35.267087Z",
   "executed_runs": 15,
   "pass_rate": 1.0,
   "passed_runs": 15,

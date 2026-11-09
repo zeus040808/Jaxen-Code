@@ -11,10 +11,12 @@ from pathlib import Path
 from .checkpoint import CHECKPOINT_NONE_STATUS, CHECKPOINT_PARTIAL_STALE_STATUS, CHECKPOINT_WORKSPACE_MISMATCH_STATUS
 from .run_state import (
     RunState,
+    STOP_REASON_APPROVAL_DENIED,
     STOP_REASON_BLOCKED,
     STOP_REASON_EPISODE_TIMEOUT,
     STOP_REASON_REPEATED_FAILED_CALL,
     STOP_REASON_INCOMPLETE_DELIVERY,
+    STATUS_COMPLETED,
 )
 from . import tools as toolkit
 from .progress import VERIFICATION_REPAIR_STEPS
@@ -272,6 +274,10 @@ class AgentLoop:
         )
         agent.emit_ui("run_started", request=user_message)
 
+        closed_calls = agent.close_interrupted_tool_calls()
+        if closed_calls:
+            agent.emit_trace(run_state, "interrupted_tool_calls_closed", {"tools": closed_calls})
+
         pending_resolution = agent.resolve_pending_input(
             responses=responses,
             fallback_text=user_message,
@@ -362,8 +368,10 @@ class AgentLoop:
 
         if resolution_status == "denied":
             final = "Approval denied. The pending action was not executed."
-            run_state.finish_success(final)
-            agent.progress.mark_completed(final)
+            # 这一轮本身是正常结束的（用户说了不），状态仍是 completed，不算失败；
+            # 但停止原因要如实：没有返回答案，报告和评测都看它
+            run_state.stop(STOP_REASON_APPROVAL_DENIED, status=STATUS_COMPLETED, final_answer=final)
+            agent.progress.mark_blocked(final)
             agent.record({"role": "assistant", "content": final, "created_at": now()})
             agent.emit_ui("approval_resolved", decision="denied", executed=False)
             self._finalize_run(

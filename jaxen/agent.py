@@ -412,6 +412,31 @@ class CodingAgent:
             self.last_archive_error = str(exc)
         self.session_path = self.session_store.save(self.session)
 
+    def close_interrupted_tool_calls(self):
+        """补上被打断的工具调用的结果，返回补了哪些工具。
+
+        工具调用在执行前就写进了会话：进程被杀、或执行中按 Ctrl+C，历史里就留下一个没有结果的调用。
+        API 要求每个工具调用都有配对的结果，否则返回 400，这个会话之后的每次请求都会失败。
+        工具可能已经做完（比如文件已改），所以结果写"未知"，让模型自己去核实。
+        """
+        history = self.session["history"]
+        last = next((item for item in reversed(history)
+                     if item.get("role") == "assistant" and (item.get("tool_calls") or item.get("tool_call"))), None)
+        if last is None:
+            return []
+        answered = {item.get("tool_call_id") for item in history if item.get("role") == "tool"}
+        closed = []
+        for call in last.get("tool_calls") or [last["tool_call"]]:
+            if call.get("id") and call["id"] not in answered:
+                self.record({
+                    "role": "tool", "name": call.get("name", ""), "args": call.get("args", {}),
+                    "content": "error: this tool call was interrupted before its result was recorded. "
+                               "It may or may not have taken effect; check the current state before retrying.",
+                    "tool_call_id": call["id"], "created_at": now(),
+                })
+                closed.append(call.get("name", ""))
+        return closed
+
     @staticmethod
     def looks_sensitive_env_name(name):
         return securitylib.looks_sensitive_env_name(name)
