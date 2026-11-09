@@ -401,7 +401,7 @@
       "expected_kinds": [
         "trim"
       ],
-      "requests_checked": 22,
+      "requests_checked": 21,
       "violations": {
         "within_budget": 0,
         "protocol": 0,

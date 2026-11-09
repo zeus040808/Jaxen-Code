@@ -1,6 +1,6 @@
 {
   "artifact_type": "memory-ablation-v2",
-  "captured_at": "2026-11-09T06:50:18.074890Z",
+  "captured_at": "2026-11-09T07:26:54.355485Z",
   "category_counts": {
     "edit_dependency": 4,
     "fact_lookup": 4,

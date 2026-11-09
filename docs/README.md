@@ -37,6 +37,7 @@
 | [fault-injection.md](evaluation/fault-injection.md) | 错误恢复的故障注入评测：23 个场景、假模型 + 真 harness，22 通过、静默失败 0；发现并修复原生工具参数坏 JSON 会整轮失败 |
 | [context-compaction.md](evaluation/context-compaction.md) | 上下文压缩模块评测：14 个场景检查预算、协议、目标、历史等不变量，全部通过；发现并修复兜底裁剪丢掉长请求后半段；真实模型摘要合格率从 50% 修到 100%（原来 29% 把对话接着往下写也被接受） |
 | [resume-recovery.md](evaluation/resume-recovery.md) | 断点恢复模块评测：19 个场景真实打断后恢复，全部通过；修复工具执行中被打断导致会话永久损坏等 3 个问题 |
+| [security-suite.md](evaluation/security-suite.md) | 安全护栏模块评测：62 个真实攻击场景（Docker），修复只读模式和审批被绕过、密钥明文落盘等问题；含已知局限 |
 
 ## results — 评测报告
 

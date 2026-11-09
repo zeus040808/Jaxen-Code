@@ -130,6 +130,9 @@ class CodingAgent:
 
         # 自动创建运行期管理模块
         self.run_store = run_store or RunStore(Path(workspace.repo_root) / ".jaxen" / "runs")
+        # 落盘前统一脱敏：用户消息、模型回答、工具参数里的密钥都会进会话和运行状态
+        self.run_store.redact = self.redact_artifact
+        self.session_store.redact = self.redact_artifact
         self.backlog = Backlog(self.root)
         self.background_jobs = BackgroundJobs()
 
@@ -353,9 +356,8 @@ class CodingAgent:
     def canonical_tool_name(name):
         return toolkit.canonical_tool_name(name)
 
-    @staticmethod
-    def tool_requires_approval(name, args):
-        return toolkit.tool_requires_approval(name, args)
+    def tool_requires_approval(self, name, args):
+        return toolkit.tool_requires_approval(name, args, root=self.root)
 
     # 构建前缀提示词
     def build_prefix(self):
@@ -405,7 +407,7 @@ class CodingAgent:
         self.session["history"].append(item)
         self.session["archive_next_sequence"] = sequence_no + 1
         try:
-            item["archive_message_id"] = self.session_archive.append(self.session, sequence_no, item)
+            item["archive_message_id"] = self.session_archive.append(self.session, sequence_no, self.redact_artifact(item))
             self.last_archive_error = ""
         except Exception as exc:
             # 可检索索引损坏不应吞掉权威的 Session JSON；下一次启动会重新 sync。

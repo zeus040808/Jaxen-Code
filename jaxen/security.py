@@ -59,32 +59,37 @@ def detected_secret_env_summary(env=None, secret_env_names=None):
     }
 
 
-def redact_text(text, env=None, secret_env_names=None):
-    text = str(text)
-    for _, value in sorted(
-        detected_secret_env_items(env=env, secret_env_names=secret_env_names),
-        key=lambda item: len(item[1]),
-        reverse=True,
-    ):
+def _secret_values(env=None, secret_env_names=None):
+    items = detected_secret_env_items(env=env, secret_env_names=secret_env_names)
+    return sorted((value for _, value in items), key=len, reverse=True)  # 长的先替换，防止短值把长值切开
+
+
+def _replace_secrets(text, values):
+    for value in values:
         text = text.replace(value, REDACTED_VALUE)
     return text
 
 
+def redact_text(text, env=None, secret_env_names=None):
+    return _replace_secrets(str(text), _secret_values(env, secret_env_names))
+
+
 def redact_artifact(value, key=None, env=None, secret_env_names=None):
-    if key and is_secret_env_name(key, secret_env_names=secret_env_names):
-        return REDACTED_VALUE
-    if isinstance(value, dict):
-        return {
-            str(item_key): redact_artifact(item_value, key=item_key, env=env, secret_env_names=secret_env_names)
-            for item_key, item_value in value.items()
-        }
-    if isinstance(value, list):
-        return [redact_artifact(item, key=key, env=env, secret_env_names=secret_env_names) for item in value]
-    if isinstance(value, tuple):
-        return [redact_artifact(item, key=key, env=env, secret_env_names=secret_env_names) for item in value]
-    if isinstance(value, str):
-        return redact_text(value, env=env, secret_env_names=secret_env_names)
-    return value
+    # 密钥列表只算一次：每次保存会话都要走一遍，逐个字符串扫环境变量，长会话下明显变慢
+    values = _secret_values(env, secret_env_names)
+
+    def walk(item, item_key):
+        if item_key and is_secret_env_name(item_key, secret_env_names=secret_env_names):
+            return REDACTED_VALUE
+        if isinstance(item, dict):
+            return {str(k): walk(v, k) for k, v in item.items()}
+        if isinstance(item, (list, tuple)):
+            return [walk(v, item_key) for v in item]
+        if isinstance(item, str):
+            return _replace_secrets(item, values)
+        return item
+
+    return walk(value, key)
 
 
 def shell_env(env=None, allowlist=(), root="."):

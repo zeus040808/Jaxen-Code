@@ -13,6 +13,8 @@ class SessionStore:
         # session文件夹
         self.root = Path(root)   # 把字符串路径转成 Path 对象，方便后续用 / 拼接文件名
         self.root.mkdir(parents=True, exist_ok=True)
+        # 由 CodingAgent 设置：落盘前脱敏。用户消息、模型回答里的密钥都会进会话，要在存储这一层统一挡住
+        self.redact = None
 
     # 把 session ID 转成文件路径
     def path(self, session_id):
@@ -37,7 +39,8 @@ class SessionStore:
                 prefix=path.name + ".",
                 suffix=".tmp",
             ) as handle:
-                json.dump(session, handle, indent=2, ensure_ascii=False, sort_keys=True)
+                payload = self.redact(session) if self.redact else session
+                json.dump(payload, handle, indent=2, ensure_ascii=False, sort_keys=True)
                 handle.write("\n")
                 temp_name = handle.name
             temp_path = Path(temp_name)

@@ -4,6 +4,8 @@
 如何做参数校验，以及最终如何执行，都是在这里定义的。
 """
 
+import glob
+import shlex
 import json
 import locale
 import os
@@ -13,6 +15,7 @@ import ast
 import difflib
 import fnmatch
 import textwrap
+from pathlib import Path
 from functools import partial
 
 from .workspace import IGNORED_PATH_NAMES, MAX_TOOL_OUTPUT
@@ -351,13 +354,40 @@ _MUTATING_COMMAND_WORDS = re.compile(
 )
 
 
-def shell_command_is_read_only(command):
+# 被判成只读的命令不需要审批，只读模式下也放行，所以这里宁可多拦：拦错只是多问一次，放错就是绕过。
+# 2026-11-09 安全评测实测绕过：换行、$()、反引号能带上任意命令；git --output 能写文件；rg --pre 能执行程序。
+_SHELL_EXPANSION = re.compile(r"[\n\r`$]|<\(")
+_UNSAFE_READ_FLAGS = re.compile(r"(?:^|\s)(?:--(?:output|ext-diff|textconv|pre|pre-glob|follow|exec)\b|-L(?:\s|$))")
+_WINDOWS_SWITCH = re.compile(r"(?<=\s)/[A-Za-z?](?=\s|$)")
+_PATH_LEAVES_REPO = re.compile(r"(?:^|[\s'\"=:])(?:[/\\~]|[A-Za-z]:[/\\])|(?:^|[\s/\\'\"=])\.\.(?:[\s/\\'\"]|$)")
+
+
+def _argument_escapes_root(command, root):
+    """实参（含通配符展开）解析后跑到仓库外：挡住 cat link.txt、cat link*、cd linkdir 这类经符号链接的读取。"""
+    root = os.path.realpath(root)
+    try:
+        tokens = shlex.split(re.sub(r"&&|;|\||&", " ", command))
+    except ValueError:
+        return True
+    for token in tokens:
+        for hit in glob.glob(os.path.join(root, token)):
+            real = os.path.realpath(hit)
+            if real != root and not real.startswith(root + os.sep):
+                return True
+    return False
+
+
+def shell_command_is_read_only(command, root=None):
     command = str(command or "").strip()
     if (
         not command
         or _MUTATING_COMMAND_WORDS.search(command)
         or re.search(r"(?i)(^|&&|(?<!&)\&(?!&)|;|\|)\s*(rd|md)(?:\s|$)", command)
         or any(token in command for token in (">", ">>"))
+        or _SHELL_EXPANSION.search(command)
+        or _UNSAFE_READ_FLAGS.search(command)
+        or _PATH_LEAVES_REPO.search(_WINDOWS_SWITCH.sub(" ", command))
+        or (root is not None and _argument_escapes_root(command, root))
     ):
         return False
     # Every chained segment must be an explicitly known inspection command.
@@ -365,10 +395,10 @@ def shell_command_is_read_only(command):
     return bool(segments) and all(_READ_ONLY_COMMANDS.match(part) for part in segments)
 
 
-def tool_requires_approval(name, args):
+def tool_requires_approval(name, args, root=None):
     name = canonical_tool_name(name)
     if name == "run_shell":
-        return not shell_command_is_read_only((args or {}).get("command", ""))
+        return not shell_command_is_read_only((args or {}).get("command", ""), root=root)
     if name == "investigate":
         return bool(INVESTIGATE_TOOL_SPEC["risky"])
     for specs in (BASE_TOOL_SPECS, BACKLOG_TOOL_SPECS, PROGRESS_TOOL_SPECS, MEMORY_TOOL_SPECS, SKILL_TOOL_SPECS):
@@ -743,16 +773,28 @@ def _project_files(context, base):
     git 仓库里用 `git ls-files`（含未跟踪文件，遵守 .gitignore），和 rg 一样跳过依赖目录与构建产物；
     不是 git 仓库时遍历目录，只跳过固定的几个目录。
     """
-    listed = subprocess.run(["git", "ls-files", "-co", "--exclude-standard", "-z"], cwd=base, capture_output=True)
-    if listed.returncode == 0:
+    if not Path(base).exists():  # 路径写错要明确报错：返回"没有匹配"会让模型以为代码不存在
+        raise ValueError(f"path does not exist: {base}")
+
+    def stays_in_root(item):
+        # 符号链接本身在仓库里，指向的文件可能在外面：search 会把内容读出来（read_file 有路径检查，这里没有）
+        return not item.is_symlink() or item.resolve().is_relative_to(Path(context.root).resolve())
+
+    try:
+        listed = subprocess.run(["git", "ls-files", "-co", "--exclude-standard", "-z"], cwd=base, capture_output=True)
+    except OSError:  # 没装 git：退回遍历目录，不能让搜索类工具全部报错
+        listed = None
+    if listed is not None and listed.returncode == 0:
         names = [name for name in listed.stdout.decode("utf-8", errors="replace").split("\0") if name]
         # 未跟踪文件也会列出来：目标仓库的 .gitignore 不认识 agent 自己的 .jaxen 状态目录，不过滤就会搜到
         # 自己的 run_state、trace（2026-11-05 在 SWE-bench transcript 里发现 search 结果里是 .jaxen/runs/...）
         return [base / name for name in sorted(names)
-                if (base / name).is_file() and not any(part in IGNORED_PATH_NAMES for part in name.split("/"))]
+                if (base / name).is_file() and stays_in_root(base / name)
+                and not any(part in IGNORED_PATH_NAMES for part in name.split("/"))]
     return [
         item for item in sorted(base.rglob("*"))
-        if item.is_file() and not any(part in IGNORED_PATH_NAMES for part in item.relative_to(context.root).parts)
+        if item.is_file() and stays_in_root(item)
+        and not any(part in IGNORED_PATH_NAMES for part in item.relative_to(context.root).parts)
     ]
 
 

@@ -19,6 +19,7 @@ class RunStore:
     def __init__(self, root):
         self.root = Path(root)
         self.root.mkdir(parents=True, exist_ok=True)
+        self.redact = None  # 由 CodingAgent 设置：run_state 里有用户请求和最终回答
 
     def run_dir(self, run_id):
         return self.root / _run_id(run_id)
@@ -51,7 +52,8 @@ class RunStore:
     def write_run_state(self, run_state):
         path = self.run_state_path(run_state)
         path.parent.mkdir(parents=True, exist_ok=True)
-        self._write_json_atomic(path, run_state.to_dict())
+        payload = run_state.to_dict()
+        self._write_json_atomic(path, self.redact(payload) if self.redact else payload)
         return path
 
     # 添加trace（不覆盖旧事件） event为传入的payload事件+时间

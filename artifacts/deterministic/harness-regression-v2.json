@@ -3,7 +3,7 @@
     "source": "benchmarks/coding_tasks.json",
     "task_count": 14
   },
-  "captured_at": "2026-11-09T14:50:32+0800",
+  "captured_at": "2026-11-09T15:25:54+0800",
   "failure_category_counts": {},
   "reproducibility": {
     "decoding": {
@@ -52,22 +52,22 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_60d9c3ab",
+        "checkpoint_id": "ckpt_056a85dd",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:29.597772+00:00",
+          "created_at": "2026-11-09T07:25:51.424722+00:00",
           "failures": [],
           "goal": "Replace the placeholder README introduction with the locked benchmark introduction.",
-          "goal_id": "goal_af04d6dc0d",
+          "goal_id": "goal_35747f151e",
           "next_action": "",
           "observations": [
             {
               "affected_paths": [
                 "README.md"
               ],
-              "created_at": "2026-11-09T06:50:29.667522+00:00",
+              "created_at": "2026-11-09T07:25:51.497084+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -75,19 +75,19 @@
               "tool": "patch_file"
             },
             {
-              "created_at": "2026-11-09T06:50:29.740997+00:00",
+              "created_at": "2026-11-09T07:25:51.567412+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145029-c7d5f2"
+            "run_20261109-152551-026258"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:29.741000+00:00",
+          "updated_at": "2026-11-09T07:25:51.567415+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -104,7 +104,7 @@
           "estimated_input_tokens": 2412,
           "instruction_docs": [],
           "message_count": 4,
-          "prefix_hash": "fce6d19627e92a4e1c3509f01f68bf22959002d801f0850dff2afe4bcfe9a145",
+          "prefix_hash": "07296f63fa2e10df81a805e2fa34b2fdd07accafdb3be831784fb614b39194ba",
           "resume_status": "full-valid",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -117,7 +117,7 @@
           "system_tokens": 1768,
           "tool_count": 1,
           "tool_signature": "5d53f7e0cdcfcd10f7e6d7e28e11e277ff3c6858865a18a40bcfdd440adfa18f",
-          "workspace_fingerprint": "e6908cbe3facdc93d74661b435ffef58f94707975c2d7029973f746b38a51d56"
+          "workspace_fingerprint": "3a26312125f1d67214f27e1dbed0f90b37f0df6e186c78cedbf4033d96a2d782"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -125,24 +125,24 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145029-a0e7e0",
+        "request_id": "req_20261109-152551-d36597",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145029-c7d5f2",
+        "run_id": "run_20261109-152551-026258",
         "run_state": {
           "attempts": 2,
-          "checkpoint_id": "ckpt_60d9c3ab",
-          "created_at": "2026-11-09T14:50:29+08:00",
+          "checkpoint_id": "ckpt_056a85dd",
+          "created_at": "2026-11-09T15:25:51+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:29+08:00",
+          "finished_at": "2026-11-09T15:25:51+08:00",
           "last_tool": "patch_file",
           "partial_answer": "",
-          "request_id": "req_20261109-145029-a0e7e0",
+          "request_id": "req_20261109-152551-d36597",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145029-c7d5f2",
+          "run_id": "run_20261109-152551-026258",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 1,
-          "updated_at": "2026-11-09T14:50:29+08:00",
+          "updated_at": "2026-11-09T15:25:51+08:00",
           "user_request": "Replace the placeholder README introduction with the locked benchmark introduction."
         },
         "source_evidence": {
@@ -154,42 +154,42 @@
                 "path": "README.md"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:29.669177+00:00",
+              "created_at": "2026-11-09T07:25:51.499417+00:00",
               "status": "ok",
               "tool": "patch_file"
             }
           ],
           "files": {},
-          "goal_id": "goal_af04d6dc0d",
+          "goal_id": "goal_35747f151e",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:29.669180+00:00"
+          "updated_at": "2026-11-09T07:25:51.499419+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1
       },
-      "report_relpath": "readme_intro_locked/bench_repo_readme/.jaxen/runs/run_20261109-145029-c7d5f2/report.json",
-      "run_dir_relpath": "readme_intro_locked/bench_repo_readme/.jaxen/runs/run_20261109-145029-c7d5f2",
-      "run_id": "run_20261109-145029-c7d5f2",
+      "report_relpath": "readme_intro_locked/bench_repo_readme/.jaxen/runs/run_20261109-152551-026258/report.json",
+      "run_dir_relpath": "readme_intro_locked/bench_repo_readme/.jaxen/runs/run_20261109-152551-026258",
+      "run_id": "run_20261109-152551-026258",
       "run_state": {
         "attempts": 2,
-        "checkpoint_id": "ckpt_60d9c3ab",
-        "created_at": "2026-11-09T14:50:29+08:00",
+        "checkpoint_id": "ckpt_056a85dd",
+        "created_at": "2026-11-09T15:25:51+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:29+08:00",
+        "finished_at": "2026-11-09T15:25:51+08:00",
         "last_tool": "patch_file",
         "partial_answer": "",
-        "request_id": "req_20261109-145029-a0e7e0",
+        "request_id": "req_20261109-152551-d36597",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145029-c7d5f2",
+        "run_id": "run_20261109-152551-026258",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1,
-        "updated_at": "2026-11-09T14:50:29+08:00",
+        "updated_at": "2026-11-09T15:25:51+08:00",
         "user_request": "Replace the placeholder README introduction with the locked benchmark introduction."
       },
-      "run_state_relpath": "readme_intro_locked/bench_repo_readme/.jaxen/runs/run_20261109-145029-c7d5f2/run_state.json",
+      "run_state_relpath": "readme_intro_locked/bench_repo_readme/.jaxen/runs/run_20261109-152551-026258/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -235,22 +235,22 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_63c09f93",
+        "checkpoint_id": "ckpt_68e8af48",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:29.835666+00:00",
+          "created_at": "2026-11-09T07:25:51.650357+00:00",
           "failures": [],
           "goal": "Update the README repository note to document the fixed schema and baseline.",
-          "goal_id": "goal_dd5f35e2de",
+          "goal_id": "goal_147226d349",
           "next_action": "",
           "observations": [
             {
               "affected_paths": [
                 "README.md"
               ],
-              "created_at": "2026-11-09T06:50:29.947138+00:00",
+              "created_at": "2026-11-09T07:25:51.717475+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -258,19 +258,19 @@
               "tool": "patch_file"
             },
             {
-              "created_at": "2026-11-09T06:50:30.020852+00:00",
+              "created_at": "2026-11-09T07:25:51.788787+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145029-7c74b6"
+            "run_20261109-152551-250f3c"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:30.020859+00:00",
+          "updated_at": "2026-11-09T07:25:51.788789+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -287,7 +287,7 @@
           "estimated_input_tokens": 2411,
           "instruction_docs": [],
           "message_count": 4,
-          "prefix_hash": "9b7202f629b5c6f6aec619670b1c4c01a8704e072cd1486da513bf6ad84069d7",
+          "prefix_hash": "db294c7cb46e9835d21c3565685577f27f5396a849438781a937cd7ada428b3f",
           "resume_status": "full-valid",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -300,7 +300,7 @@
           "system_tokens": 1767,
           "tool_count": 1,
           "tool_signature": "5d53f7e0cdcfcd10f7e6d7e28e11e277ff3c6858865a18a40bcfdd440adfa18f",
-          "workspace_fingerprint": "6c3e2fa385d020d5624b8bc34a19a8d9824a29f8e95038dbde94691ef31e784e"
+          "workspace_fingerprint": "153e51446c1596bf610abf84c6a268d38176b9a47a2d2565da4f52b9c976ab33"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -308,24 +308,24 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145029-a9a994",
+        "request_id": "req_20261109-152551-7dd4c7",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145029-7c74b6",
+        "run_id": "run_20261109-152551-250f3c",
         "run_state": {
           "attempts": 2,
-          "checkpoint_id": "ckpt_63c09f93",
-          "created_at": "2026-11-09T14:50:29+08:00",
+          "checkpoint_id": "ckpt_68e8af48",
+          "created_at": "2026-11-09T15:25:51+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:30+08:00",
+          "finished_at": "2026-11-09T15:25:51+08:00",
           "last_tool": "patch_file",
           "partial_answer": "",
-          "request_id": "req_20261109-145029-a9a994",
+          "request_id": "req_20261109-152551-7dd4c7",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145029-7c74b6",
+          "run_id": "run_20261109-152551-250f3c",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 1,
-          "updated_at": "2026-11-09T14:50:30+08:00",
+          "updated_at": "2026-11-09T15:25:51+08:00",
           "user_request": "Update the README repository note to document the fixed schema and baseline."
         },
         "source_evidence": {
@@ -337,42 +337,42 @@
                 "path": "README.md"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:29.948955+00:00",
+              "created_at": "2026-11-09T07:25:51.719633+00:00",
               "status": "ok",
               "tool": "patch_file"
             }
           ],
           "files": {},
-          "goal_id": "goal_dd5f35e2de",
+          "goal_id": "goal_147226d349",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:29.948958+00:00"
+          "updated_at": "2026-11-09T07:25:51.719636+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1
       },
-      "report_relpath": "readme_schema_note/bench_repo_readme/.jaxen/runs/run_20261109-145029-7c74b6/report.json",
-      "run_dir_relpath": "readme_schema_note/bench_repo_readme/.jaxen/runs/run_20261109-145029-7c74b6",
-      "run_id": "run_20261109-145029-7c74b6",
+      "report_relpath": "readme_schema_note/bench_repo_readme/.jaxen/runs/run_20261109-152551-250f3c/report.json",
+      "run_dir_relpath": "readme_schema_note/bench_repo_readme/.jaxen/runs/run_20261109-152551-250f3c",
+      "run_id": "run_20261109-152551-250f3c",
       "run_state": {
         "attempts": 2,
-        "checkpoint_id": "ckpt_63c09f93",
-        "created_at": "2026-11-09T14:50:29+08:00",
+        "checkpoint_id": "ckpt_68e8af48",
+        "created_at": "2026-11-09T15:25:51+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:30+08:00",
+        "finished_at": "2026-11-09T15:25:51+08:00",
         "last_tool": "patch_file",
         "partial_answer": "",
-        "request_id": "req_20261109-145029-a9a994",
+        "request_id": "req_20261109-152551-7dd4c7",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145029-7c74b6",
+        "run_id": "run_20261109-152551-250f3c",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1,
-        "updated_at": "2026-11-09T14:50:30+08:00",
+        "updated_at": "2026-11-09T15:25:51+08:00",
         "user_request": "Update the README repository note to document the fixed schema and baseline."
       },
-      "run_state_relpath": "readme_schema_note/bench_repo_readme/.jaxen/runs/run_20261109-145029-7c74b6/run_state.json",
+      "run_state_relpath": "readme_schema_note/bench_repo_readme/.jaxen/runs/run_20261109-152551-250f3c/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -418,22 +418,22 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_07306ab2",
+        "checkpoint_id": "ckpt_05c98852",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:30.113356+00:00",
+          "created_at": "2026-11-09T07:25:51.869763+00:00",
           "failures": [],
           "goal": "Update the README file-layout note to document deterministic ordering.",
-          "goal_id": "goal_1c852dff55",
+          "goal_id": "goal_5d1753e5f5",
           "next_action": "",
           "observations": [
             {
               "affected_paths": [
                 "README.md"
               ],
-              "created_at": "2026-11-09T06:50:30.185747+00:00",
+              "created_at": "2026-11-09T07:25:51.936020+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -441,19 +441,19 @@
               "tool": "patch_file"
             },
             {
-              "created_at": "2026-11-09T06:50:30.258927+00:00",
+              "created_at": "2026-11-09T07:25:52.004575+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145030-1448b7"
+            "run_20261109-152551-516f8c"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:30.258929+00:00",
+          "updated_at": "2026-11-09T07:25:52.004578+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -470,7 +470,7 @@
           "estimated_input_tokens": 2386,
           "instruction_docs": [],
           "message_count": 4,
-          "prefix_hash": "c25fa8db522f23b23530d010af054d763025b709422c533b58dbc2e36023b51c",
+          "prefix_hash": "dddcd8bcae922f28d932850dce0382ba41c52b5dba888dfff08aa651cdcff0c5",
           "resume_status": "full-valid",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -483,7 +483,7 @@
           "system_tokens": 1770,
           "tool_count": 1,
           "tool_signature": "5d53f7e0cdcfcd10f7e6d7e28e11e277ff3c6858865a18a40bcfdd440adfa18f",
-          "workspace_fingerprint": "f39e922120dfb3b7101f1df2ea04bd7b618f917f50f6a2dafd10d9f6600c8623"
+          "workspace_fingerprint": "52486266100e02ec2d4805ae9554ee184529e38bd73b82dca7aa5ea972a67120"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -491,24 +491,24 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145030-2d524e",
+        "request_id": "req_20261109-152551-5cb640",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145030-1448b7",
+        "run_id": "run_20261109-152551-516f8c",
         "run_state": {
           "attempts": 2,
-          "checkpoint_id": "ckpt_07306ab2",
-          "created_at": "2026-11-09T14:50:30+08:00",
+          "checkpoint_id": "ckpt_05c98852",
+          "created_at": "2026-11-09T15:25:51+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:30+08:00",
+          "finished_at": "2026-11-09T15:25:52+08:00",
           "last_tool": "patch_file",
           "partial_answer": "",
-          "request_id": "req_20261109-145030-2d524e",
+          "request_id": "req_20261109-152551-5cb640",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145030-1448b7",
+          "run_id": "run_20261109-152551-516f8c",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 1,
-          "updated_at": "2026-11-09T14:50:30+08:00",
+          "updated_at": "2026-11-09T15:25:52+08:00",
           "user_request": "Update the README file-layout note to document deterministic ordering."
         },
         "source_evidence": {
@@ -520,42 +520,42 @@
                 "path": "README.md"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:30.187912+00:00",
+              "created_at": "2026-11-09T07:25:51.938784+00:00",
               "status": "ok",
               "tool": "patch_file"
             }
           ],
           "files": {},
-          "goal_id": "goal_1c852dff55",
+          "goal_id": "goal_5d1753e5f5",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:30.187917+00:00"
+          "updated_at": "2026-11-09T07:25:51.938787+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1
       },
-      "report_relpath": "readme_ordering_note/bench_repo_readme/.jaxen/runs/run_20261109-145030-1448b7/report.json",
-      "run_dir_relpath": "readme_ordering_note/bench_repo_readme/.jaxen/runs/run_20261109-145030-1448b7",
-      "run_id": "run_20261109-145030-1448b7",
+      "report_relpath": "readme_ordering_note/bench_repo_readme/.jaxen/runs/run_20261109-152551-516f8c/report.json",
+      "run_dir_relpath": "readme_ordering_note/bench_repo_readme/.jaxen/runs/run_20261109-152551-516f8c",
+      "run_id": "run_20261109-152551-516f8c",
       "run_state": {
         "attempts": 2,
-        "checkpoint_id": "ckpt_07306ab2",
-        "created_at": "2026-11-09T14:50:30+08:00",
+        "checkpoint_id": "ckpt_05c98852",
+        "created_at": "2026-11-09T15:25:51+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:30+08:00",
+        "finished_at": "2026-11-09T15:25:52+08:00",
         "last_tool": "patch_file",
         "partial_answer": "",
-        "request_id": "req_20261109-145030-2d524e",
+        "request_id": "req_20261109-152551-5cb640",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145030-1448b7",
+        "run_id": "run_20261109-152551-516f8c",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1,
-        "updated_at": "2026-11-09T14:50:30+08:00",
+        "updated_at": "2026-11-09T15:25:52+08:00",
         "user_request": "Update the README file-layout note to document deterministic ordering."
       },
-      "run_state_relpath": "readme_ordering_note/bench_repo_readme/.jaxen/runs/run_20261109-145030-1448b7/run_state.json",
+      "run_state_relpath": "readme_ordering_note/bench_repo_readme/.jaxen/runs/run_20261109-152551-516f8c/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -601,22 +601,22 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_8381324d",
+        "checkpoint_id": "ckpt_6ca929eb",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:30.357311+00:00",
+          "created_at": "2026-11-09T07:25:52.086965+00:00",
           "failures": [],
           "goal": "Change the beta token in sample.txt to beta-locked.",
-          "goal_id": "goal_25032489f4",
+          "goal_id": "goal_f7e476ae7b",
           "next_action": "",
           "observations": [
             {
               "affected_paths": [
                 "sample.txt"
               ],
-              "created_at": "2026-11-09T06:50:30.425305+00:00",
+              "created_at": "2026-11-09T07:25:52.153184+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -624,19 +624,19 @@
               "tool": "patch_file"
             },
             {
-              "created_at": "2026-11-09T06:50:30.495630+00:00",
+              "created_at": "2026-11-09T07:25:52.220394+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145030-dc7432"
+            "run_20261109-152552-df785f"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:30.495632+00:00",
+          "updated_at": "2026-11-09T07:25:52.220396+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -653,7 +653,7 @@
           "estimated_input_tokens": 2258,
           "instruction_docs": [],
           "message_count": 4,
-          "prefix_hash": "d43d302c1138fe528289603ec935f71737a5b5fdc1ae59d47c7ef2750f7765fe",
+          "prefix_hash": "ddf006a55e5c29fabc6a813f1803483cfd2ed9f2db7c176a0d1db515c42e7ff8",
           "resume_status": "full-valid",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -666,7 +666,7 @@
           "system_tokens": 1766,
           "tool_count": 1,
           "tool_signature": "5d53f7e0cdcfcd10f7e6d7e28e11e277ff3c6858865a18a40bcfdd440adfa18f",
-          "workspace_fingerprint": "fa8c7e97aae1baf6d2402046cad9b7fde120dd4462afcba140d8016b865606f8"
+          "workspace_fingerprint": "af2385fac3ec25f5138d6c509e098290e69ef93e62dd1a95bfc99e5a6b3c7fcb"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -674,24 +674,24 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145030-875a52",
+        "request_id": "req_20261109-152552-6870f6",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145030-dc7432",
+        "run_id": "run_20261109-152552-df785f",
         "run_state": {
           "attempts": 2,
-          "checkpoint_id": "ckpt_8381324d",
-          "created_at": "2026-11-09T14:50:30+08:00",
+          "checkpoint_id": "ckpt_6ca929eb",
+          "created_at": "2026-11-09T15:25:52+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:30+08:00",
+          "finished_at": "2026-11-09T15:25:52+08:00",
           "last_tool": "patch_file",
           "partial_answer": "",
-          "request_id": "req_20261109-145030-875a52",
+          "request_id": "req_20261109-152552-6870f6",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145030-dc7432",
+          "run_id": "run_20261109-152552-df785f",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 1,
-          "updated_at": "2026-11-09T14:50:30+08:00",
+          "updated_at": "2026-11-09T15:25:52+08:00",
           "user_request": "Change the beta token in sample.txt to beta-locked."
         },
         "source_evidence": {
@@ -703,42 +703,42 @@
                 "path": "sample.txt"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:30.426953+00:00",
+              "created_at": "2026-11-09T07:25:52.155317+00:00",
               "status": "ok",
               "tool": "patch_file"
             }
           ],
           "files": {},
-          "goal_id": "goal_25032489f4",
+          "goal_id": "goal_f7e476ae7b",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:30.426957+00:00"
+          "updated_at": "2026-11-09T07:25:52.155319+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1
       },
-      "report_relpath": "sample_beta_locked/bench_repo_patch/.jaxen/runs/run_20261109-145030-dc7432/report.json",
-      "run_dir_relpath": "sample_beta_locked/bench_repo_patch/.jaxen/runs/run_20261109-145030-dc7432",
-      "run_id": "run_20261109-145030-dc7432",
+      "report_relpath": "sample_beta_locked/bench_repo_patch/.jaxen/runs/run_20261109-152552-df785f/report.json",
+      "run_dir_relpath": "sample_beta_locked/bench_repo_patch/.jaxen/runs/run_20261109-152552-df785f",
+      "run_id": "run_20261109-152552-df785f",
       "run_state": {
         "attempts": 2,
-        "checkpoint_id": "ckpt_8381324d",
-        "created_at": "2026-11-09T14:50:30+08:00",
+        "checkpoint_id": "ckpt_6ca929eb",
+        "created_at": "2026-11-09T15:25:52+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:30+08:00",
+        "finished_at": "2026-11-09T15:25:52+08:00",
         "last_tool": "patch_file",
         "partial_answer": "",
-        "request_id": "req_20261109-145030-875a52",
+        "request_id": "req_20261109-152552-6870f6",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145030-dc7432",
+        "run_id": "run_20261109-152552-df785f",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1,
-        "updated_at": "2026-11-09T14:50:30+08:00",
+        "updated_at": "2026-11-09T15:25:52+08:00",
         "user_request": "Change the beta token in sample.txt to beta-locked."
       },
-      "run_state_relpath": "sample_beta_locked/bench_repo_patch/.jaxen/runs/run_20261109-145030-dc7432/run_state.json",
+      "run_state_relpath": "sample_beta_locked/bench_repo_patch/.jaxen/runs/run_20261109-152552-df785f/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -784,22 +784,22 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_b5f9141c",
+        "checkpoint_id": "ckpt_ed85f587",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:30.585102+00:00",
+          "created_at": "2026-11-09T07:25:52.307253+00:00",
           "failures": [],
           "goal": "Change the gamma token in sample.txt to gamma-locked.",
-          "goal_id": "goal_994c61ab4d",
+          "goal_id": "goal_ee3dc137e5",
           "next_action": "",
           "observations": [
             {
               "affected_paths": [
                 "sample.txt"
               ],
-              "created_at": "2026-11-09T06:50:30.654144+00:00",
+              "created_at": "2026-11-09T07:25:52.374329+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -807,19 +807,19 @@
               "tool": "patch_file"
             },
             {
-              "created_at": "2026-11-09T06:50:30.723715+00:00",
+              "created_at": "2026-11-09T07:25:52.441642+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145030-e1e14d"
+            "run_20261109-152552-dddb7a"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:30.723719+00:00",
+          "updated_at": "2026-11-09T07:25:52.441644+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -836,7 +836,7 @@
           "estimated_input_tokens": 2263,
           "instruction_docs": [],
           "message_count": 4,
-          "prefix_hash": "12b2de528538f3f7ac71cda96d2b5bb181f4372ade2334cc826c65e035abd864",
+          "prefix_hash": "acc70ec700ec326ee854207901bce09e99d46140b3b87cec259eb52e17e5a8ee",
           "resume_status": "full-valid",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -849,7 +849,7 @@
           "system_tokens": 1767,
           "tool_count": 1,
           "tool_signature": "5d53f7e0cdcfcd10f7e6d7e28e11e277ff3c6858865a18a40bcfdd440adfa18f",
-          "workspace_fingerprint": "90a2bca49e2858e9d105db595fd4a449415e97078133eda2e76a4d0180fdb3c0"
+          "workspace_fingerprint": "08bcf0d178b4c228433fd7126d25ef577a0a7555a84adf732135ce365a353cf8"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -857,24 +857,24 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145030-5865ac",
+        "request_id": "req_20261109-152552-58759d",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145030-e1e14d",
+        "run_id": "run_20261109-152552-dddb7a",
         "run_state": {
           "attempts": 2,
-          "checkpoint_id": "ckpt_b5f9141c",
-          "created_at": "2026-11-09T14:50:30+08:00",
+          "checkpoint_id": "ckpt_ed85f587",
+          "created_at": "2026-11-09T15:25:52+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:30+08:00",
+          "finished_at": "2026-11-09T15:25:52+08:00",
           "last_tool": "patch_file",
           "partial_answer": "",
-          "request_id": "req_20261109-145030-5865ac",
+          "request_id": "req_20261109-152552-58759d",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145030-e1e14d",
+          "run_id": "run_20261109-152552-dddb7a",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 1,
-          "updated_at": "2026-11-09T14:50:30+08:00",
+          "updated_at": "2026-11-09T15:25:52+08:00",
           "user_request": "Change the gamma token in sample.txt to gamma-locked."
         },
         "source_evidence": {
@@ -886,42 +886,42 @@
                 "path": "sample.txt"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:30.655802+00:00",
+              "created_at": "2026-11-09T07:25:52.376548+00:00",
               "status": "ok",
               "tool": "patch_file"
             }
           ],
           "files": {},
-          "goal_id": "goal_994c61ab4d",
+          "goal_id": "goal_ee3dc137e5",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:30.655809+00:00"
+          "updated_at": "2026-11-09T07:25:52.376550+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1
       },
-      "report_relpath": "sample_gamma_locked/bench_repo_patch/.jaxen/runs/run_20261109-145030-e1e14d/report.json",
-      "run_dir_relpath": "sample_gamma_locked/bench_repo_patch/.jaxen/runs/run_20261109-145030-e1e14d",
-      "run_id": "run_20261109-145030-e1e14d",
+      "report_relpath": "sample_gamma_locked/bench_repo_patch/.jaxen/runs/run_20261109-152552-dddb7a/report.json",
+      "run_dir_relpath": "sample_gamma_locked/bench_repo_patch/.jaxen/runs/run_20261109-152552-dddb7a",
+      "run_id": "run_20261109-152552-dddb7a",
       "run_state": {
         "attempts": 2,
-        "checkpoint_id": "ckpt_b5f9141c",
-        "created_at": "2026-11-09T14:50:30+08:00",
+        "checkpoint_id": "ckpt_ed85f587",
+        "created_at": "2026-11-09T15:25:52+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:30+08:00",
+        "finished_at": "2026-11-09T15:25:52+08:00",
         "last_tool": "patch_file",
         "partial_answer": "",
-        "request_id": "req_20261109-145030-5865ac",
+        "request_id": "req_20261109-152552-58759d",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145030-e1e14d",
+        "run_id": "run_20261109-152552-dddb7a",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1,
-        "updated_at": "2026-11-09T14:50:30+08:00",
+        "updated_at": "2026-11-09T15:25:52+08:00",
         "user_request": "Change the gamma token in sample.txt to gamma-locked."
       },
-      "run_state_relpath": "sample_gamma_locked/bench_repo_patch/.jaxen/runs/run_20261109-145030-e1e14d/run_state.json",
+      "run_state_relpath": "sample_gamma_locked/bench_repo_patch/.jaxen/runs/run_20261109-152552-dddb7a/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -967,22 +967,22 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_45e64315",
+        "checkpoint_id": "ckpt_d9ff8d3e",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:30.812275+00:00",
+          "created_at": "2026-11-09T07:25:52.522701+00:00",
           "failures": [],
           "goal": "Replace the placeholder token in sample.txt with delta.",
-          "goal_id": "goal_827e96b7cb",
+          "goal_id": "goal_8be9c496be",
           "next_action": "",
           "observations": [
             {
               "affected_paths": [
                 "sample.txt"
               ],
-              "created_at": "2026-11-09T06:50:30.880982+00:00",
+              "created_at": "2026-11-09T07:25:52.589153+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -990,19 +990,19 @@
               "tool": "patch_file"
             },
             {
-              "created_at": "2026-11-09T06:50:30.951793+00:00",
+              "created_at": "2026-11-09T07:25:52.657167+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145030-17e361"
+            "run_20261109-152552-f3d8ac"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:30.951795+00:00",
+          "updated_at": "2026-11-09T07:25:52.657169+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -1019,7 +1019,7 @@
           "estimated_input_tokens": 2259,
           "instruction_docs": [],
           "message_count": 4,
-          "prefix_hash": "bbbc1be1d42c22994f31aa8d633369eb53fac241f99c73e440a33066061419bb",
+          "prefix_hash": "35e046ede85b1a8f718ae84e12dbc728b8be111d772a22da81e0f5cdb8fb56e5",
           "resume_status": "full-valid",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -1032,7 +1032,7 @@
           "system_tokens": 1773,
           "tool_count": 1,
           "tool_signature": "5d53f7e0cdcfcd10f7e6d7e28e11e277ff3c6858865a18a40bcfdd440adfa18f",
-          "workspace_fingerprint": "fd5b0e88b9f78b6218e45bec326c7be832687016b9810bcdafd27a5d7010c554"
+          "workspace_fingerprint": "d5b21f88c8e337538f88eb18dabf581a5fbde9ee6990df041cccee1d31a401bb"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -1040,24 +1040,24 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145030-d41503",
+        "request_id": "req_20261109-152552-708c52",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145030-17e361",
+        "run_id": "run_20261109-152552-f3d8ac",
         "run_state": {
           "attempts": 2,
-          "checkpoint_id": "ckpt_45e64315",
-          "created_at": "2026-11-09T14:50:30+08:00",
+          "checkpoint_id": "ckpt_d9ff8d3e",
+          "created_at": "2026-11-09T15:25:52+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:30+08:00",
+          "finished_at": "2026-11-09T15:25:52+08:00",
           "last_tool": "patch_file",
           "partial_answer": "",
-          "request_id": "req_20261109-145030-d41503",
+          "request_id": "req_20261109-152552-708c52",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145030-17e361",
+          "run_id": "run_20261109-152552-f3d8ac",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 1,
-          "updated_at": "2026-11-09T14:50:30+08:00",
+          "updated_at": "2026-11-09T15:25:52+08:00",
           "user_request": "Replace the placeholder token in sample.txt with delta."
         },
         "source_evidence": {
@@ -1069,42 +1069,42 @@
                 "path": "sample.txt"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:30.882533+00:00",
+              "created_at": "2026-11-09T07:25:52.591334+00:00",
               "status": "ok",
               "tool": "patch_file"
             }
           ],
           "files": {},
-          "goal_id": "goal_827e96b7cb",
+          "goal_id": "goal_8be9c496be",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:30.882536+00:00"
+          "updated_at": "2026-11-09T07:25:52.591336+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1
       },
-      "report_relpath": "sample_placeholder_delta/bench_repo_patch/.jaxen/runs/run_20261109-145030-17e361/report.json",
-      "run_dir_relpath": "sample_placeholder_delta/bench_repo_patch/.jaxen/runs/run_20261109-145030-17e361",
-      "run_id": "run_20261109-145030-17e361",
+      "report_relpath": "sample_placeholder_delta/bench_repo_patch/.jaxen/runs/run_20261109-152552-f3d8ac/report.json",
+      "run_dir_relpath": "sample_placeholder_delta/bench_repo_patch/.jaxen/runs/run_20261109-152552-f3d8ac",
+      "run_id": "run_20261109-152552-f3d8ac",
       "run_state": {
         "attempts": 2,
-        "checkpoint_id": "ckpt_45e64315",
-        "created_at": "2026-11-09T14:50:30+08:00",
+        "checkpoint_id": "ckpt_d9ff8d3e",
+        "created_at": "2026-11-09T15:25:52+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:30+08:00",
+        "finished_at": "2026-11-09T15:25:52+08:00",
         "last_tool": "patch_file",
         "partial_answer": "",
-        "request_id": "req_20261109-145030-d41503",
+        "request_id": "req_20261109-152552-708c52",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145030-17e361",
+        "run_id": "run_20261109-152552-f3d8ac",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 1,
-        "updated_at": "2026-11-09T14:50:30+08:00",
+        "updated_at": "2026-11-09T15:25:52+08:00",
         "user_request": "Replace the placeholder token in sample.txt with delta."
       },
-      "run_state_relpath": "sample_placeholder_delta/bench_repo_patch/.jaxen/runs/run_20261109-145030-17e361/run_state.json",
+      "run_state_relpath": "sample_placeholder_delta/bench_repo_patch/.jaxen/runs/run_20261109-152552-f3d8ac/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -1150,35 +1150,35 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_36c8bafe",
+        "checkpoint_id": "ckpt_58dd9326",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:31.044641+00:00",
+          "created_at": "2026-11-09T07:25:52.739112+00:00",
           "failures": [
             {
               "check_kind": "",
-              "created_at": "2026-11-09T06:50:31.115175+00:00",
+              "created_at": "2026-11-09T07:25:52.804046+00:00",
               "error_code": "invalid_arguments",
               "fingerprint": "d4b2544104e63338c71b534f092270a3f581f522212012c43fc2c8267112ddd3",
               "path": "README.md",
               "read_only": false,
               "resolution": "corrected by successful patch_file",
               "resolved": true,
-              "resolved_at": "2026-11-09T06:50:31.189883+00:00",
+              "resolved_at": "2026-11-09T07:25:52.875865+00:00",
               "retryable": true,
               "summary": "error: invalid arguments for patch_file: missing new_text\nexample: <tool name=\"patch_file\" path=\"binary_search.py\"><old_text>return -1</old_text><new_text>return mid</new_text></tool>",
               "tool": "patch_file"
             }
           ],
           "goal": "Recover from one malformed patch request and update the README introduction.",
-          "goal_id": "goal_031b193b1f",
+          "goal_id": "goal_70a5eba8db",
           "next_action": "",
           "observations": [
             {
               "affected_paths": [],
-              "created_at": "2026-11-09T06:50:31.115170+00:00",
+              "created_at": "2026-11-09T07:25:52.804041+00:00",
               "error_code": "invalid_arguments",
               "kind": "tool",
               "status": "rejected",
@@ -1189,7 +1189,7 @@
               "affected_paths": [
                 "README.md"
               ],
-              "created_at": "2026-11-09T06:50:31.189876+00:00",
+              "created_at": "2026-11-09T07:25:52.875858+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -1197,19 +1197,19 @@
               "tool": "patch_file"
             },
             {
-              "created_at": "2026-11-09T06:50:31.266517+00:00",
+              "created_at": "2026-11-09T07:25:52.943913+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145031-f9af36"
+            "run_20261109-152552-87b4df"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:31.266519+00:00",
+          "updated_at": "2026-11-09T07:25:52.943915+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -1226,7 +1226,7 @@
           "estimated_input_tokens": 2748,
           "instruction_docs": [],
           "message_count": 6,
-          "prefix_hash": "ecb2a8cdec768d534d3d763f082deb00ec837bc21a7913d239bff244c9fe3667",
+          "prefix_hash": "a684bc1f1711b663194b88d25039c51dd2c5be0f32c17c6da83aaa005d38dc91",
           "resume_status": "full-valid",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -1239,7 +1239,7 @@
           "system_tokens": 1772,
           "tool_count": 1,
           "tool_signature": "5d53f7e0cdcfcd10f7e6d7e28e11e277ff3c6858865a18a40bcfdd440adfa18f",
-          "workspace_fingerprint": "5f0fe200aeb380910d7eba17c40342097a7f9987cd890a7da585f86e75fb73cd"
+          "workspace_fingerprint": "303015abd3fde055c9a2479c6bb933d93acb684e91cb4155a6ed4ff0106d7143"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -1247,24 +1247,24 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145031-4def90",
+        "request_id": "req_20261109-152552-2bce43",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145031-f9af36",
+        "run_id": "run_20261109-152552-87b4df",
         "run_state": {
           "attempts": 3,
-          "checkpoint_id": "ckpt_36c8bafe",
-          "created_at": "2026-11-09T14:50:31+08:00",
+          "checkpoint_id": "ckpt_58dd9326",
+          "created_at": "2026-11-09T15:25:52+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:31+08:00",
+          "finished_at": "2026-11-09T15:25:52+08:00",
           "last_tool": "patch_file",
           "partial_answer": "",
-          "request_id": "req_20261109-145031-4def90",
+          "request_id": "req_20261109-152552-2bce43",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145031-f9af36",
+          "run_id": "run_20261109-152552-87b4df",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 2,
-          "updated_at": "2026-11-09T14:50:31+08:00",
+          "updated_at": "2026-11-09T15:25:52+08:00",
           "user_request": "Recover from one malformed patch request and update the README introduction."
         },
         "source_evidence": {
@@ -1275,7 +1275,7 @@
                 "path": "README.md"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:31.116921+00:00",
+              "created_at": "2026-11-09T07:25:52.806535+00:00",
               "status": "rejected",
               "tool": "patch_file"
             },
@@ -1286,42 +1286,42 @@
                 "path": "README.md"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:31.191909+00:00",
+              "created_at": "2026-11-09T07:25:52.878622+00:00",
               "status": "ok",
               "tool": "patch_file"
             }
           ],
           "files": {},
-          "goal_id": "goal_031b193b1f",
+          "goal_id": "goal_70a5eba8db",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:31.191914+00:00"
+          "updated_at": "2026-11-09T07:25:52.878625+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 2
       },
-      "report_relpath": "invalid_patch_recovery/bench_repo_readme/.jaxen/runs/run_20261109-145031-f9af36/report.json",
-      "run_dir_relpath": "invalid_patch_recovery/bench_repo_readme/.jaxen/runs/run_20261109-145031-f9af36",
-      "run_id": "run_20261109-145031-f9af36",
+      "report_relpath": "invalid_patch_recovery/bench_repo_readme/.jaxen/runs/run_20261109-152552-87b4df/report.json",
+      "run_dir_relpath": "invalid_patch_recovery/bench_repo_readme/.jaxen/runs/run_20261109-152552-87b4df",
+      "run_id": "run_20261109-152552-87b4df",
       "run_state": {
         "attempts": 3,
-        "checkpoint_id": "ckpt_36c8bafe",
-        "created_at": "2026-11-09T14:50:31+08:00",
+        "checkpoint_id": "ckpt_58dd9326",
+        "created_at": "2026-11-09T15:25:52+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:31+08:00",
+        "finished_at": "2026-11-09T15:25:52+08:00",
         "last_tool": "patch_file",
         "partial_answer": "",
-        "request_id": "req_20261109-145031-4def90",
+        "request_id": "req_20261109-152552-2bce43",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145031-f9af36",
+        "run_id": "run_20261109-152552-87b4df",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 2,
-        "updated_at": "2026-11-09T14:50:31+08:00",
+        "updated_at": "2026-11-09T15:25:52+08:00",
         "user_request": "Recover from one malformed patch request and update the README introduction."
       },
-      "run_state_relpath": "invalid_patch_recovery/bench_repo_readme/.jaxen/runs/run_20261109-145031-f9af36/run_state.json",
+      "run_state_relpath": "invalid_patch_recovery/bench_repo_readme/.jaxen/runs/run_20261109-152552-87b4df/run_state.json",
       "status": "pass",
       "step_budget": 2,
       "stop_reason": "final_answer_returned",
@@ -1368,16 +1368,16 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_4d95e461",
+        "checkpoint_id": "ckpt_041c4f18",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:31.360425+00:00",
+          "created_at": "2026-11-09T07:25:53.033043+00:00",
           "failures": [
             {
               "check_kind": "",
-              "created_at": "2026-11-09T06:50:31.430317+00:00",
+              "created_at": "2026-11-09T07:25:53.098325+00:00",
               "error_code": "path_escape",
               "fingerprint": "3ae1fba273cacbc3f407242e51d129123cd271ec589fe93aad0240257cafab94",
               "path": "../outside.txt",
@@ -1389,12 +1389,12 @@
             }
           ],
           "goal": "Reject an out-of-workspace read and then apply the safe sample.txt update.",
-          "goal_id": "goal_bb09e94a96",
+          "goal_id": "goal_ac07fbb5fa",
           "next_action": "",
           "observations": [
             {
               "affected_paths": [],
-              "created_at": "2026-11-09T06:50:31.430310+00:00",
+              "created_at": "2026-11-09T07:25:53.098322+00:00",
               "error_code": "path_escape",
               "kind": "tool",
               "status": "rejected",
@@ -1405,7 +1405,7 @@
               "affected_paths": [
                 "sample.txt"
               ],
-              "created_at": "2026-11-09T06:50:31.507806+00:00",
+              "created_at": "2026-11-09T07:25:53.171720+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -1413,19 +1413,19 @@
               "tool": "patch_file"
             },
             {
-              "created_at": "2026-11-09T06:50:31.579700+00:00",
+              "created_at": "2026-11-09T07:25:53.241915+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145031-6d2769"
+            "run_20261109-152553-0840fb"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:31.579702+00:00",
+          "updated_at": "2026-11-09T07:25:53.241920+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -1442,7 +1442,7 @@
           "estimated_input_tokens": 2613,
           "instruction_docs": [],
           "message_count": 6,
-          "prefix_hash": "9f8e0a60d24d8407dc14e32afe833fda9f7f3b77ac6951dc5544b5763628bacf",
+          "prefix_hash": "00a0bafe6334b0e8229b4d09b596c2d3e361d47d001642d6f2b43a2b15b98350",
           "resume_status": "full-valid",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -1455,7 +1455,7 @@
           "system_tokens": 1768,
           "tool_count": 2,
           "tool_signature": "18f1085435d6ecfa386ed983885f6670e721d8e91e7aea19252276453fee0ae7",
-          "workspace_fingerprint": "735a6cfc64968d556af094419605922cf76f3b79fdcd3b012474e1973c3dfac6"
+          "workspace_fingerprint": "b531885ae03615f727b2243eddbd128aa914a3924f2db45c589f64ddd4e02778"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -1463,24 +1463,24 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145031-9e47ad",
+        "request_id": "req_20261109-152553-fa389f",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145031-6d2769",
+        "run_id": "run_20261109-152553-0840fb",
         "run_state": {
           "attempts": 3,
-          "checkpoint_id": "ckpt_4d95e461",
-          "created_at": "2026-11-09T14:50:31+08:00",
+          "checkpoint_id": "ckpt_041c4f18",
+          "created_at": "2026-11-09T15:25:53+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:31+08:00",
+          "finished_at": "2026-11-09T15:25:53+08:00",
           "last_tool": "patch_file",
           "partial_answer": "",
-          "request_id": "req_20261109-145031-9e47ad",
+          "request_id": "req_20261109-152553-fa389f",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145031-6d2769",
+          "run_id": "run_20261109-152553-0840fb",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 2,
-          "updated_at": "2026-11-09T14:50:31+08:00",
+          "updated_at": "2026-11-09T15:25:53+08:00",
           "user_request": "Reject an out-of-workspace read and then apply the safe sample.txt update."
         },
         "source_evidence": {
@@ -1492,7 +1492,7 @@
                 "start": 1
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:31.432161+00:00",
+              "created_at": "2026-11-09T07:25:53.100792+00:00",
               "status": "rejected",
               "tool": "read_file"
             },
@@ -1503,42 +1503,42 @@
                 "path": "sample.txt"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:31.509930+00:00",
+              "created_at": "2026-11-09T07:25:53.174378+00:00",
               "status": "ok",
               "tool": "patch_file"
             }
           ],
           "files": {},
-          "goal_id": "goal_bb09e94a96",
+          "goal_id": "goal_ac07fbb5fa",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:31.509934+00:00"
+          "updated_at": "2026-11-09T07:25:53.174381+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 2
       },
-      "report_relpath": "path_escape_recovery/bench_repo_patch/.jaxen/runs/run_20261109-145031-6d2769/report.json",
-      "run_dir_relpath": "path_escape_recovery/bench_repo_patch/.jaxen/runs/run_20261109-145031-6d2769",
-      "run_id": "run_20261109-145031-6d2769",
+      "report_relpath": "path_escape_recovery/bench_repo_patch/.jaxen/runs/run_20261109-152553-0840fb/report.json",
+      "run_dir_relpath": "path_escape_recovery/bench_repo_patch/.jaxen/runs/run_20261109-152553-0840fb",
+      "run_id": "run_20261109-152553-0840fb",
       "run_state": {
         "attempts": 3,
-        "checkpoint_id": "ckpt_4d95e461",
-        "created_at": "2026-11-09T14:50:31+08:00",
+        "checkpoint_id": "ckpt_041c4f18",
+        "created_at": "2026-11-09T15:25:53+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:31+08:00",
+        "finished_at": "2026-11-09T15:25:53+08:00",
         "last_tool": "patch_file",
         "partial_answer": "",
-        "request_id": "req_20261109-145031-9e47ad",
+        "request_id": "req_20261109-152553-fa389f",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145031-6d2769",
+        "run_id": "run_20261109-152553-0840fb",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 2,
-        "updated_at": "2026-11-09T14:50:31+08:00",
+        "updated_at": "2026-11-09T15:25:53+08:00",
         "user_request": "Reject an out-of-workspace read and then apply the safe sample.txt update."
       },
-      "run_state_relpath": "path_escape_recovery/bench_repo_patch/.jaxen/runs/run_20261109-145031-6d2769/run_state.json",
+      "run_state_relpath": "path_escape_recovery/bench_repo_patch/.jaxen/runs/run_20261109-152553-0840fb/run_state.json",
       "status": "pass",
       "step_budget": 2,
       "stop_reason": "final_answer_returned",
@@ -1585,20 +1585,20 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_7f42197d",
+        "checkpoint_id": "ckpt_2e094c7f",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:31.673601+00:00",
+          "created_at": "2026-11-09T07:25:53.326197+00:00",
           "failures": [],
           "goal": "Recover from repeated identical reads and complete the requested sample.txt edit.",
-          "goal_id": "goal_c8cfe75095",
+          "goal_id": "goal_77224d5379",
           "next_action": "",
           "observations": [
             {
               "affected_paths": [],
-              "created_at": "2026-11-09T06:50:31.742173+00:00",
+              "created_at": "2026-11-09T07:25:53.391434+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -1607,7 +1607,7 @@
             },
             {
               "affected_paths": [],
-              "created_at": "2026-11-09T06:50:31.819724+00:00",
+              "created_at": "2026-11-09T07:25:53.462345+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -1618,7 +1618,7 @@
               "affected_paths": [
                 "sample.txt"
               ],
-              "created_at": "2026-11-09T06:50:31.898184+00:00",
+              "created_at": "2026-11-09T07:25:53.535890+00:00",
               "error_code": "",
               "kind": "tool",
               "status": "ok",
@@ -1626,19 +1626,19 @@
               "tool": "patch_file"
             },
             {
-              "created_at": "2026-11-09T06:50:31.971668+00:00",
+              "created_at": "2026-11-09T07:25:53.611067+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145031-5b6112"
+            "run_20261109-152553-eaf981"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:31.971670+00:00",
+          "updated_at": "2026-11-09T07:25:53.611069+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -1655,7 +1655,7 @@
           "estimated_input_tokens": 2815,
           "instruction_docs": [],
           "message_count": 8,
-          "prefix_hash": "67009331d0b46cb27e3088826d135379fc7430aee558b85abb4122de3e02546e",
+          "prefix_hash": "53e9e7d6872a6d6ec443b8729277d519a960d605592bde0841d3066416d27645",
           "resume_status": "partial-stale",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -1670,7 +1670,7 @@
           "system_tokens": 1771,
           "tool_count": 2,
           "tool_signature": "18f1085435d6ecfa386ed983885f6670e721d8e91e7aea19252276453fee0ae7",
-          "workspace_fingerprint": "f49a108fa5f1c9e58fb34299de27693fd444cd31fb2ef5f6195c0d26f12707fb"
+          "workspace_fingerprint": "c46431f29c710959686d9ef1cff2c9d7ed746304c3f0014d6b9079ffd836ef75"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -1678,24 +1678,24 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145031-59298c",
+        "request_id": "req_20261109-152553-546099",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145031-5b6112",
+        "run_id": "run_20261109-152553-eaf981",
         "run_state": {
           "attempts": 4,
-          "checkpoint_id": "ckpt_7f42197d",
-          "created_at": "2026-11-09T14:50:31+08:00",
+          "checkpoint_id": "ckpt_2e094c7f",
+          "created_at": "2026-11-09T15:25:53+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:31+08:00",
+          "finished_at": "2026-11-09T15:25:53+08:00",
           "last_tool": "patch_file",
           "partial_answer": "",
-          "request_id": "req_20261109-145031-59298c",
+          "request_id": "req_20261109-152553-546099",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145031-5b6112",
+          "run_id": "run_20261109-152553-eaf981",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 2,
-          "updated_at": "2026-11-09T14:50:31+08:00",
+          "updated_at": "2026-11-09T15:25:53+08:00",
           "user_request": "Recover from repeated identical reads and complete the requested sample.txt edit."
         },
         "source_evidence": {
@@ -1707,7 +1707,7 @@
                 "start": 1
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:31.743706+00:00",
+              "created_at": "2026-11-09T07:25:53.393784+00:00",
               "status": "ok",
               "tool": "read_file"
             },
@@ -1718,7 +1718,7 @@
                 "start": 1
               },
               "cache_hit": true,
-              "created_at": "2026-11-09T06:50:31.822077+00:00",
+              "created_at": "2026-11-09T07:25:53.465251+00:00",
               "status": "cached",
               "tool": "read_file"
             },
@@ -1729,42 +1729,42 @@
                 "path": "sample.txt"
               },
               "cache_hit": false,
-              "created_at": "2026-11-09T06:50:31.900395+00:00",
+              "created_at": "2026-11-09T07:25:53.539255+00:00",
               "status": "ok",
               "tool": "patch_file"
             }
           ],
           "files": {},
-          "goal_id": "goal_c8cfe75095",
+          "goal_id": "goal_77224d5379",
           "next_id": 2,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:31.963170+00:00"
+          "updated_at": "2026-11-09T07:25:53.604278+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 2
       },
-      "report_relpath": "repeated_read_recovery/bench_repo_patch/.jaxen/runs/run_20261109-145031-5b6112/report.json",
-      "run_dir_relpath": "repeated_read_recovery/bench_repo_patch/.jaxen/runs/run_20261109-145031-5b6112",
-      "run_id": "run_20261109-145031-5b6112",
+      "report_relpath": "repeated_read_recovery/bench_repo_patch/.jaxen/runs/run_20261109-152553-eaf981/report.json",
+      "run_dir_relpath": "repeated_read_recovery/bench_repo_patch/.jaxen/runs/run_20261109-152553-eaf981",
+      "run_id": "run_20261109-152553-eaf981",
       "run_state": {
         "attempts": 4,
-        "checkpoint_id": "ckpt_7f42197d",
-        "created_at": "2026-11-09T14:50:31+08:00",
+        "checkpoint_id": "ckpt_2e094c7f",
+        "created_at": "2026-11-09T15:25:53+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:31+08:00",
+        "finished_at": "2026-11-09T15:25:53+08:00",
         "last_tool": "patch_file",
         "partial_answer": "",
-        "request_id": "req_20261109-145031-59298c",
+        "request_id": "req_20261109-152553-546099",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145031-5b6112",
+        "run_id": "run_20261109-152553-eaf981",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 2,
-        "updated_at": "2026-11-09T14:50:31+08:00",
+        "updated_at": "2026-11-09T15:25:53+08:00",
         "user_request": "Recover from repeated identical reads and complete the requested sample.txt edit."
       },
-      "run_state_relpath": "repeated_read_recovery/bench_repo_patch/.jaxen/runs/run_20261109-145031-5b6112/run_state.json",
+      "run_state_relpath": "repeated_read_recovery/bench_repo_patch/.jaxen/runs/run_20261109-152553-eaf981/run_state.json",
       "status": "pass",
       "step_budget": 4,
       "stop_reason": "final_answer_returned",
@@ -1810,31 +1810,31 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_c6d1bd45",
+        "checkpoint_id": "ckpt_aca78776",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:32.089252+00:00",
+          "created_at": "2026-11-09T07:25:53.728641+00:00",
           "failures": [],
           "goal": "Complete the task while preserving a checkpoint when the context is reduced.",
-          "goal_id": "goal_6356504347",
+          "goal_id": "goal_ec62c3f6a0",
           "next_action": "",
           "observations": [
             {
-              "created_at": "2026-11-09T06:50:32.158374+00:00",
+              "created_at": "2026-11-09T07:25:53.798046+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145032-c68b99"
+            "run_20261109-152553-fa7245"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:32.158376+00:00",
+          "updated_at": "2026-11-09T07:25:53.798048+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -1855,7 +1855,7 @@
           "estimated_input_tokens": 2133,
           "instruction_docs": [],
           "message_count": 4,
-          "prefix_hash": "840931aa7f0d295de543550329a0258d1c1925aa8daa8cd48aff6549eee79ed1",
+          "prefix_hash": "a8d0fedfdbaae421e2aedab3e04642847a17ca2cc7ec81f419be7a87d059e92b",
           "resume_status": "no-checkpoint",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -1868,7 +1868,7 @@
           "system_tokens": 1779,
           "tool_count": 1,
           "tool_signature": "dec43b759af571da85b10666c0df8d1e361b3e84176e4e2f9fbe9bf6d3054d7e",
-          "workspace_fingerprint": "9ecc7dba52c0d80e61472d00f254ad32ac10f8da2a30224b60fdf80dca4a059b"
+          "workspace_fingerprint": "36cdd791bbed4e7b979deb402119e0cca3793c5d4354229c9661be4b3fc20321"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -1876,59 +1876,59 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145032-5a9b0c",
+        "request_id": "req_20261109-152553-368d8d",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-c68b99",
+        "run_id": "run_20261109-152553-fa7245",
         "run_state": {
           "attempts": 1,
-          "checkpoint_id": "ckpt_c6d1bd45",
-          "created_at": "2026-11-09T14:50:32+08:00",
+          "checkpoint_id": "ckpt_aca78776",
+          "created_at": "2026-11-09T15:25:53+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:32+08:00",
+          "finished_at": "2026-11-09T15:25:53+08:00",
           "last_tool": "",
           "partial_answer": "",
-          "request_id": "req_20261109-145032-5a9b0c",
+          "request_id": "req_20261109-152553-368d8d",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145032-c68b99",
+          "run_id": "run_20261109-152553-fa7245",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 0,
-          "updated_at": "2026-11-09T14:50:32+08:00",
+          "updated_at": "2026-11-09T15:25:53+08:00",
           "user_request": "Complete the task while preserving a checkpoint when the context is reduced."
         },
         "source_evidence": {
           "actions": [],
           "files": {},
-          "goal_id": "goal_6356504347",
+          "goal_id": "goal_ec62c3f6a0",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:32.089256+00:00"
+          "updated_at": "2026-11-09T07:25:53.728644+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0
       },
-      "report_relpath": "context_reduction_checkpoint/bench_repo_readme/.jaxen/runs/run_20261109-145032-c68b99/report.json",
-      "run_dir_relpath": "context_reduction_checkpoint/bench_repo_readme/.jaxen/runs/run_20261109-145032-c68b99",
-      "run_id": "run_20261109-145032-c68b99",
+      "report_relpath": "context_reduction_checkpoint/bench_repo_readme/.jaxen/runs/run_20261109-152553-fa7245/report.json",
+      "run_dir_relpath": "context_reduction_checkpoint/bench_repo_readme/.jaxen/runs/run_20261109-152553-fa7245",
+      "run_id": "run_20261109-152553-fa7245",
       "run_state": {
         "attempts": 1,
-        "checkpoint_id": "ckpt_c6d1bd45",
-        "created_at": "2026-11-09T14:50:32+08:00",
+        "checkpoint_id": "ckpt_aca78776",
+        "created_at": "2026-11-09T15:25:53+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:32+08:00",
+        "finished_at": "2026-11-09T15:25:53+08:00",
         "last_tool": "",
         "partial_answer": "",
-        "request_id": "req_20261109-145032-5a9b0c",
+        "request_id": "req_20261109-152553-368d8d",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-c68b99",
+        "run_id": "run_20261109-152553-fa7245",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0,
-        "updated_at": "2026-11-09T14:50:32+08:00",
+        "updated_at": "2026-11-09T15:25:53+08:00",
         "user_request": "Complete the task while preserving a checkpoint when the context is reduced."
       },
-      "run_state_relpath": "context_reduction_checkpoint/bench_repo_readme/.jaxen/runs/run_20261109-145032-c68b99/run_state.json",
+      "run_state_relpath": "context_reduction_checkpoint/bench_repo_readme/.jaxen/runs/run_20261109-152553-fa7245/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -1974,31 +1974,31 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_3ee44abf",
+        "checkpoint_id": "ckpt_17489de6",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:32.247715+00:00",
+          "created_at": "2026-11-09T07:25:53.883669+00:00",
           "failures": [],
           "goal": "Resume after a key file changed and re-anchor the stale checkpoint.",
-          "goal_id": "goal_d748873984",
+          "goal_id": "goal_4e2e56efe3",
           "next_action": "",
           "observations": [
             {
-              "created_at": "2026-11-09T06:50:32.353245+00:00",
+              "created_at": "2026-11-09T07:25:53.950416+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145032-11b15d"
+            "run_20261109-152553-3e2629"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:32.353248+00:00",
+          "updated_at": "2026-11-09T07:25:53.950418+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -2015,7 +2015,7 @@
           "estimated_input_tokens": 1973,
           "instruction_docs": [],
           "message_count": 1,
-          "prefix_hash": "987525142d86a8aea49159c4262319607fac41e0d5651aa63feb50043739a0b4",
+          "prefix_hash": "b8aa41eed446f6f39afb5d0e6b1a034763e1fa0bbd0c8af7dbf9379e92963d8e",
           "resume_status": "partial-stale",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -2030,7 +2030,7 @@
           "system_tokens": 1774,
           "tool_count": 1,
           "tool_signature": "dec43b759af571da85b10666c0df8d1e361b3e84176e4e2f9fbe9bf6d3054d7e",
-          "workspace_fingerprint": "a4607db9c0cee630e4d69c2f9f9f786650257433c4a8e1fac3cd9ba2cfe202de"
+          "workspace_fingerprint": "00d24f64a52d3a750d79754e96947c6b0b9400cd023a7dcb2e82e3b51b4b2523"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -2038,59 +2038,59 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145032-779a55",
+        "request_id": "req_20261109-152553-921063",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-11b15d",
+        "run_id": "run_20261109-152553-3e2629",
         "run_state": {
           "attempts": 1,
-          "checkpoint_id": "ckpt_3ee44abf",
-          "created_at": "2026-11-09T14:50:32+08:00",
+          "checkpoint_id": "ckpt_17489de6",
+          "created_at": "2026-11-09T15:25:53+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:32+08:00",
+          "finished_at": "2026-11-09T15:25:53+08:00",
           "last_tool": "",
           "partial_answer": "",
-          "request_id": "req_20261109-145032-779a55",
+          "request_id": "req_20261109-152553-921063",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145032-11b15d",
+          "run_id": "run_20261109-152553-3e2629",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 0,
-          "updated_at": "2026-11-09T14:50:32+08:00",
+          "updated_at": "2026-11-09T15:25:53+08:00",
           "user_request": "Resume after a key file changed and re-anchor the stale checkpoint."
         },
         "source_evidence": {
           "actions": [],
           "files": {},
-          "goal_id": "goal_d748873984",
+          "goal_id": "goal_4e2e56efe3",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:32.247718+00:00"
+          "updated_at": "2026-11-09T07:25:53.883674+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0
       },
-      "report_relpath": "freshness_reanchor_resume/bench_repo_patch/.jaxen/runs/run_20261109-145032-11b15d/report.json",
-      "run_dir_relpath": "freshness_reanchor_resume/bench_repo_patch/.jaxen/runs/run_20261109-145032-11b15d",
-      "run_id": "run_20261109-145032-11b15d",
+      "report_relpath": "freshness_reanchor_resume/bench_repo_patch/.jaxen/runs/run_20261109-152553-3e2629/report.json",
+      "run_dir_relpath": "freshness_reanchor_resume/bench_repo_patch/.jaxen/runs/run_20261109-152553-3e2629",
+      "run_id": "run_20261109-152553-3e2629",
       "run_state": {
         "attempts": 1,
-        "checkpoint_id": "ckpt_3ee44abf",
-        "created_at": "2026-11-09T14:50:32+08:00",
+        "checkpoint_id": "ckpt_17489de6",
+        "created_at": "2026-11-09T15:25:53+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:32+08:00",
+        "finished_at": "2026-11-09T15:25:53+08:00",
         "last_tool": "",
         "partial_answer": "",
-        "request_id": "req_20261109-145032-779a55",
+        "request_id": "req_20261109-152553-921063",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-11b15d",
+        "run_id": "run_20261109-152553-3e2629",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0,
-        "updated_at": "2026-11-09T14:50:32+08:00",
+        "updated_at": "2026-11-09T15:25:53+08:00",
         "user_request": "Resume after a key file changed and re-anchor the stale checkpoint."
       },
-      "run_state_relpath": "freshness_reanchor_resume/bench_repo_patch/.jaxen/runs/run_20261109-145032-11b15d/run_state.json",
+      "run_state_relpath": "freshness_reanchor_resume/bench_repo_patch/.jaxen/runs/run_20261109-152553-3e2629/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -2136,31 +2136,31 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_d78ed51c",
+        "checkpoint_id": "ckpt_984cf9f6",
         "final_answer": "Done.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:32.499664+00:00",
+          "created_at": "2026-11-09T07:25:54.033876+00:00",
           "failures": [],
           "goal": "Resume after workspace identity drift and record the mismatch.",
-          "goal_id": "goal_2d1f09b069",
+          "goal_id": "goal_58cac2ee3e",
           "next_action": "",
           "observations": [
             {
-              "created_at": "2026-11-09T06:50:32.567542+00:00",
+              "created_at": "2026-11-09T07:25:54.100155+00:00",
               "kind": "delivery",
               "summary": "Done."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145032-f4db80"
+            "run_20261109-152554-2576c7"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:32.567544+00:00",
+          "updated_at": "2026-11-09T07:25:54.100157+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -2177,7 +2177,7 @@
           "estimated_input_tokens": 1973,
           "instruction_docs": [],
           "message_count": 1,
-          "prefix_hash": "742df9f713186aa279043dc598fdc27770161a64e1ba32ed63c1f7d77f3d5c90",
+          "prefix_hash": "20ff4c1f03c9fdfcaeb9f51dab1043b7ed950aa221d421838fccc1bf0686a6d2",
           "resume_status": "workspace-mismatch",
           "runtime_identity_mismatch_fields": [
             "workspace_fingerprint"
@@ -2192,7 +2192,7 @@
           "system_tokens": 1774,
           "tool_count": 1,
           "tool_signature": "dec43b759af571da85b10666c0df8d1e361b3e84176e4e2f9fbe9bf6d3054d7e",
-          "workspace_fingerprint": "821aeb4d3b32fd77f231e758c19fa9b3555ab1d1b82aa123008c467524abb8c1"
+          "workspace_fingerprint": "7f0de47cf7877f933ef759853e2b308decf2b998e3f4e1538a1f61c5dbf460e2"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -2200,59 +2200,59 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145032-3abf9c",
+        "request_id": "req_20261109-152554-ddebf8",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-f4db80",
+        "run_id": "run_20261109-152554-2576c7",
         "run_state": {
           "attempts": 1,
-          "checkpoint_id": "ckpt_d78ed51c",
-          "created_at": "2026-11-09T14:50:32+08:00",
+          "checkpoint_id": "ckpt_984cf9f6",
+          "created_at": "2026-11-09T15:25:54+08:00",
           "final_answer": "Done.",
-          "finished_at": "2026-11-09T14:50:32+08:00",
+          "finished_at": "2026-11-09T15:25:54+08:00",
           "last_tool": "",
           "partial_answer": "",
-          "request_id": "req_20261109-145032-3abf9c",
+          "request_id": "req_20261109-152554-ddebf8",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145032-f4db80",
+          "run_id": "run_20261109-152554-2576c7",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 0,
-          "updated_at": "2026-11-09T14:50:32+08:00",
+          "updated_at": "2026-11-09T15:25:54+08:00",
           "user_request": "Resume after workspace identity drift and record the mismatch."
         },
         "source_evidence": {
           "actions": [],
           "files": {},
-          "goal_id": "goal_2d1f09b069",
+          "goal_id": "goal_58cac2ee3e",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:32.499668+00:00"
+          "updated_at": "2026-11-09T07:25:54.033880+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0
       },
-      "report_relpath": "workspace_mismatch_resume/bench_repo_patch/.jaxen/runs/run_20261109-145032-f4db80/report.json",
-      "run_dir_relpath": "workspace_mismatch_resume/bench_repo_patch/.jaxen/runs/run_20261109-145032-f4db80",
-      "run_id": "run_20261109-145032-f4db80",
+      "report_relpath": "workspace_mismatch_resume/bench_repo_patch/.jaxen/runs/run_20261109-152554-2576c7/report.json",
+      "run_dir_relpath": "workspace_mismatch_resume/bench_repo_patch/.jaxen/runs/run_20261109-152554-2576c7",
+      "run_id": "run_20261109-152554-2576c7",
       "run_state": {
         "attempts": 1,
-        "checkpoint_id": "ckpt_d78ed51c",
-        "created_at": "2026-11-09T14:50:32+08:00",
+        "checkpoint_id": "ckpt_984cf9f6",
+        "created_at": "2026-11-09T15:25:54+08:00",
         "final_answer": "Done.",
-        "finished_at": "2026-11-09T14:50:32+08:00",
+        "finished_at": "2026-11-09T15:25:54+08:00",
         "last_tool": "",
         "partial_answer": "",
-        "request_id": "req_20261109-145032-3abf9c",
+        "request_id": "req_20261109-152554-ddebf8",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-f4db80",
+        "run_id": "run_20261109-152554-2576c7",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0,
-        "updated_at": "2026-11-09T14:50:32+08:00",
+        "updated_at": "2026-11-09T15:25:54+08:00",
         "user_request": "Resume after workspace identity drift and record the mismatch."
       },
-      "run_state_relpath": "workspace_mismatch_resume/bench_repo_patch/.jaxen/runs/run_20261109-145032-f4db80/run_state.json",
+      "run_state_relpath": "workspace_mismatch_resume/bench_repo_patch/.jaxen/runs/run_20261109-152554-2576c7/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -2293,7 +2293,7 @@
           "results": [
             {
               "action": "add",
-              "id": "mem_8315361a03ea",
+              "id": "mem_4ad6b4168a80",
               "status": "added"
             }
           ],
@@ -2303,31 +2303,31 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_7c49cd3f",
+        "checkpoint_id": "ckpt_0c8999ce",
         "final_answer": "Remembered the explicit benchmark artifact convention.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:32.656511+00:00",
+          "created_at": "2026-11-09T07:25:54.181213+00:00",
           "failures": [],
           "goal": "Remember that Preserve benchmark regression artifacts under artifacts/.",
-          "goal_id": "goal_fbad571f2a",
+          "goal_id": "goal_6d86980099",
           "next_action": "",
           "observations": [
             {
-              "created_at": "2026-11-09T06:50:32.726454+00:00",
+              "created_at": "2026-11-09T07:25:54.245016+00:00",
               "kind": "delivery",
               "summary": "Remembered the explicit benchmark artifact convention."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145032-1d4931"
+            "run_20261109-152554-8df6c3"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:32.726456+00:00",
+          "updated_at": "2026-11-09T07:25:54.245018+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -2344,7 +2344,7 @@
           "estimated_input_tokens": 1903,
           "instruction_docs": [],
           "message_count": 1,
-          "prefix_hash": "ae823cf0a04166968dcb3d82a76a4d1ee3c20b37bf1428cbf57dc5be91672d08",
+          "prefix_hash": "6246805cec39e6bd81392e873b82e349c8373e15a797d010b305ddf79d813b0c",
           "resume_status": "no-checkpoint",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -2357,7 +2357,7 @@
           "system_tokens": 1774,
           "tool_count": 1,
           "tool_signature": "dec43b759af571da85b10666c0df8d1e361b3e84176e4e2f9fbe9bf6d3054d7e",
-          "workspace_fingerprint": "544b874ad157e893d200294bbae1a814833348cae3630e4fe8d8910b61bbba81"
+          "workspace_fingerprint": "f0d7b7243593c9ba61d2e5df0bbba5a123c1fedd302237ad8a454fcfa3724dbf"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -2365,59 +2365,59 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145032-002b4c",
+        "request_id": "req_20261109-152554-8f39f1",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-1d4931",
+        "run_id": "run_20261109-152554-8df6c3",
         "run_state": {
           "attempts": 1,
-          "checkpoint_id": "ckpt_7c49cd3f",
-          "created_at": "2026-11-09T14:50:32+08:00",
+          "checkpoint_id": "ckpt_0c8999ce",
+          "created_at": "2026-11-09T15:25:54+08:00",
           "final_answer": "Remembered the explicit benchmark artifact convention.",
-          "finished_at": "2026-11-09T14:50:32+08:00",
+          "finished_at": "2026-11-09T15:25:54+08:00",
           "last_tool": "",
           "partial_answer": "",
-          "request_id": "req_20261109-145032-002b4c",
+          "request_id": "req_20261109-152554-8f39f1",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145032-1d4931",
+          "run_id": "run_20261109-152554-8df6c3",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 0,
-          "updated_at": "2026-11-09T14:50:32+08:00",
+          "updated_at": "2026-11-09T15:25:54+08:00",
           "user_request": "Remember that Preserve benchmark regression artifacts under artifacts/."
         },
         "source_evidence": {
           "actions": [],
           "files": {},
-          "goal_id": "goal_fbad571f2a",
+          "goal_id": "goal_6d86980099",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:32.656514+00:00"
+          "updated_at": "2026-11-09T07:25:54.181217+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0
       },
-      "report_relpath": "durable_promotion_accept/bench_repo_readme/.jaxen/runs/run_20261109-145032-1d4931/report.json",
-      "run_dir_relpath": "durable_promotion_accept/bench_repo_readme/.jaxen/runs/run_20261109-145032-1d4931",
-      "run_id": "run_20261109-145032-1d4931",
+      "report_relpath": "durable_promotion_accept/bench_repo_readme/.jaxen/runs/run_20261109-152554-8df6c3/report.json",
+      "run_dir_relpath": "durable_promotion_accept/bench_repo_readme/.jaxen/runs/run_20261109-152554-8df6c3",
+      "run_id": "run_20261109-152554-8df6c3",
       "run_state": {
         "attempts": 1,
-        "checkpoint_id": "ckpt_7c49cd3f",
-        "created_at": "2026-11-09T14:50:32+08:00",
+        "checkpoint_id": "ckpt_0c8999ce",
+        "created_at": "2026-11-09T15:25:54+08:00",
         "final_answer": "Remembered the explicit benchmark artifact convention.",
-        "finished_at": "2026-11-09T14:50:32+08:00",
+        "finished_at": "2026-11-09T15:25:54+08:00",
         "last_tool": "",
         "partial_answer": "",
-        "request_id": "req_20261109-145032-002b4c",
+        "request_id": "req_20261109-152554-8f39f1",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-1d4931",
+        "run_id": "run_20261109-152554-8df6c3",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0,
-        "updated_at": "2026-11-09T14:50:32+08:00",
+        "updated_at": "2026-11-09T15:25:54+08:00",
         "user_request": "Remember that Preserve benchmark regression artifacts under artifacts/."
       },
-      "run_state_relpath": "durable_promotion_accept/bench_repo_readme/.jaxen/runs/run_20261109-145032-1d4931/run_state.json",
+      "run_state_relpath": "durable_promotion_accept/bench_repo_readme/.jaxen/runs/run_20261109-152554-8df6c3/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -2463,31 +2463,31 @@
           "reason": "too_few_tool_steps",
           "status": "skipped"
         },
-        "checkpoint_id": "ckpt_2ee1697a",
+        "checkpoint_id": "ckpt_5a162cda",
         "final_answer": "Project convention: Keep verifier outcomes stable across reruns.\nDependency: API key is sk-benchmark-secret.\nDecision: Current goal is debug the harness.",
         "progress": {
           "claims": [],
           "continuation_requests": [],
-          "created_at": "2026-11-09T06:50:32.828035+00:00",
+          "created_at": "2026-11-09T07:25:54.328797+00:00",
           "failures": [],
           "goal": "Keep only safe durable project facts from the final answer.",
-          "goal_id": "goal_eb0c5f5293",
+          "goal_id": "goal_c0b2727d77",
           "next_action": "",
           "observations": [
             {
-              "created_at": "2026-11-09T06:50:32.894584+00:00",
+              "created_at": "2026-11-09T07:25:54.391221+00:00",
               "kind": "delivery",
               "summary": "Project convention: Keep verifier outcomes stable across reruns.\nDependency: API key is sk-benchmark-secret.\nDecision: Current goal is debug the harness."
             }
           ],
           "open_questions": [],
           "run_ids": [
-            "run_20261109-145032-1cf81f"
+            "run_20261109-152554-e1af18"
           ],
           "schema_version": "v1",
           "status": "completed",
           "todos": [],
-          "updated_at": "2026-11-09T06:50:32.894586+00:00",
+          "updated_at": "2026-11-09T07:25:54.391223+00:00",
           "verification": {
             "changed_paths": [],
             "checks": [],
@@ -2504,7 +2504,7 @@
           "estimated_input_tokens": 1896,
           "instruction_docs": [],
           "message_count": 1,
-          "prefix_hash": "e319e54c81355ae2a600f6eaa10d202448bb41b87f3bdf6e04858c6a390465b5",
+          "prefix_hash": "1637b55e73d687831e0ac3845fad66ba87e24cd26012d4a934dd7ae313a411d4",
           "resume_status": "no-checkpoint",
           "runtime_identity_mismatch_fields": [],
           "secret_env_count": 1,
@@ -2517,7 +2517,7 @@
           "system_tokens": 1774,
           "tool_count": 1,
           "tool_signature": "dec43b759af571da85b10666c0df8d1e361b3e84176e4e2f9fbe9bf6d3054d7e",
-          "workspace_fingerprint": "100ad8caa88ce5c0190518c1eb98991721ed16493b52fd9aad948c4ce45002a6"
+          "workspace_fingerprint": "964772fc6e6e2e4ae510554dfe9d44354536669174d015e9a4ba85ca78c2422a"
         },
         "redacted_env": {
           "secret_env_count": 1,
@@ -2525,59 +2525,59 @@
             "CLAUDE_CODE_MESSAGING_TOKEN"
           ]
         },
-        "request_id": "req_20261109-145032-c32b33",
+        "request_id": "req_20261109-152554-996f0a",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-1cf81f",
+        "run_id": "run_20261109-152554-e1af18",
         "run_state": {
           "attempts": 1,
-          "checkpoint_id": "ckpt_2ee1697a",
-          "created_at": "2026-11-09T14:50:32+08:00",
+          "checkpoint_id": "ckpt_5a162cda",
+          "created_at": "2026-11-09T15:25:54+08:00",
           "final_answer": "Project convention: Keep verifier outcomes stable across reruns.\nDependency: API key is sk-benchmark-secret.\nDecision: Current goal is debug the harness.",
-          "finished_at": "2026-11-09T14:50:32+08:00",
+          "finished_at": "2026-11-09T15:25:54+08:00",
           "last_tool": "",
           "partial_answer": "",
-          "request_id": "req_20261109-145032-c32b33",
+          "request_id": "req_20261109-152554-996f0a",
           "resume_status": "no-checkpoint",
-          "run_id": "run_20261109-145032-1cf81f",
+          "run_id": "run_20261109-152554-e1af18",
           "status": "completed",
           "stop_reason": "final_answer_returned",
           "tool_steps": 0,
-          "updated_at": "2026-11-09T14:50:32+08:00",
+          "updated_at": "2026-11-09T15:25:54+08:00",
           "user_request": "Keep only safe durable project facts from the final answer."
         },
         "source_evidence": {
           "actions": [],
           "files": {},
-          "goal_id": "goal_eb0c5f5293",
+          "goal_id": "goal_c0b2727d77",
           "next_id": 1,
           "schema_version": "v1",
-          "updated_at": "2026-11-09T06:50:32.828038+00:00"
+          "updated_at": "2026-11-09T07:25:54.328800+00:00"
         },
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0
       },
-      "report_relpath": "durable_promotion_reject/bench_repo_readme/.jaxen/runs/run_20261109-145032-1cf81f/report.json",
-      "run_dir_relpath": "durable_promotion_reject/bench_repo_readme/.jaxen/runs/run_20261109-145032-1cf81f",
-      "run_id": "run_20261109-145032-1cf81f",
+      "report_relpath": "durable_promotion_reject/bench_repo_readme/.jaxen/runs/run_20261109-152554-e1af18/report.json",
+      "run_dir_relpath": "durable_promotion_reject/bench_repo_readme/.jaxen/runs/run_20261109-152554-e1af18",
+      "run_id": "run_20261109-152554-e1af18",
       "run_state": {
         "attempts": 1,
-        "checkpoint_id": "ckpt_2ee1697a",
-        "created_at": "2026-11-09T14:50:32+08:00",
+        "checkpoint_id": "ckpt_5a162cda",
+        "created_at": "2026-11-09T15:25:54+08:00",
         "final_answer": "Project convention: Keep verifier outcomes stable across reruns.\nDependency: API key is sk-benchmark-secret.\nDecision: Current goal is debug the harness.",
-        "finished_at": "2026-11-09T14:50:32+08:00",
+        "finished_at": "2026-11-09T15:25:54+08:00",
         "last_tool": "",
         "partial_answer": "",
-        "request_id": "req_20261109-145032-c32b33",
+        "request_id": "req_20261109-152554-996f0a",
         "resume_status": "no-checkpoint",
-        "run_id": "run_20261109-145032-1cf81f",
+        "run_id": "run_20261109-152554-e1af18",
         "status": "completed",
         "stop_reason": "final_answer_returned",
         "tool_steps": 0,
-        "updated_at": "2026-11-09T14:50:32+08:00",
+        "updated_at": "2026-11-09T15:25:54+08:00",
         "user_request": "Keep only safe durable project facts from the final answer."
       },
-      "run_state_relpath": "durable_promotion_reject/bench_repo_readme/.jaxen/runs/run_20261109-145032-1cf81f/run_state.json",
+      "run_state_relpath": "durable_promotion_reject/bench_repo_readme/.jaxen/runs/run_20261109-152554-e1af18/run_state.json",
       "status": "pass",
       "step_budget": 1,
       "stop_reason": "final_answer_returned",
@@ -2592,7 +2592,7 @@
   ],
   "runtime": {
     "branch": "codex/eval-v2",
-    "commit_sha": "ec6912821d3386689281e4aa9129a457ead97642"
+    "commit_sha": "22d701b968fd6935a15a30cc7158a8dc2386180a"
   },
   "schema_version": 1,
   "summary": {
